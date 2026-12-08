@@ -1,3 +1,4 @@
+// Modified by William Martin-Gleason (2026) for ruskin-infer (Apache-2.0).
 #pragma once
 
 #include "vecdotq.cuh"
